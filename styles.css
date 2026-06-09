@@ -1,0 +1,36 @@
+nav{ background: blue; }
+nav ul{ list-style-type: none; }
+nav ul li{ display:inline-block; 
+padding:10px; }
+a{ color:white; 
+text-decoration: none; } 
+.about, .skill{
+  margin: 20px;
+  padding: 10px;
+}
+.project {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.project div{ width:250px; 
+height:200px;
+ border: 2px solid gray; 
+ border-radius:5px;
+  margin:10px; 
+  padding:10px; }
+.contact{ text-align: center; } 
+button{ background-color: green; 
+   color:white;
+  transition: box-shadow 0.2s ease;
+ margin-top:20px; } 
+ .project div{
+  transition: transform 0.2s ease;
+}
+
+.project div:hover{
+  transform: translateY(-5px);
+}
+footer{ text-align:center; 
+margin-top:20px; }
